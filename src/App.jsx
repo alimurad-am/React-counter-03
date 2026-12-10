@@ -1,37 +1,39 @@
-import { useState } from 'react'
-import './index.css'
+import { useState } from "react";
+import "./index.css";
 
 function App() {
-  const [count, setCount] = useState(0)
+  const [count, setCount] = useState(0);
 
-  
-  function increment(){
-     setCount(count +1)
-    console.log(count)
+  function increment() {
+    setCount(count + 1);
   }
 
-  function decrement(){
-    if(count === 0 ){
-      return
+  function decrement() {
+    if (count === 0) {
+      return;
     }
-     setCount(count - 1)
-    console.log(count)
-  
+    setCount(count - 1);
   }
-  function resetAll(){
-    setCount(0)
+  function resetAll() {
+    setCount(0);
+   
   }
 
   return (
     <>
-    <h1>{count}</h1>
-    <div className='main-container'>
-    <button onClick={increment}> click to increase</button>
-    <button onClick={decrement}> click to decrease</button>
-    <button onClick={resetAll}> click to reset </button>
-    </div>
+    <div className="outer-container">
+      <h1>{count}</h1>
+      <div className="main-container">
+        <button onClick={increment}> +</button>
+        <button className="Resetbtn" onClick={resetAll}>
+          {" "}
+          Reset{" "}
+        </button>
+        <button onClick={decrement}> -</button>
+      </div>
+      </div>
     </>
-  )
+  );
 }
 
-export default App
+export default App;

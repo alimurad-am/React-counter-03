@@ -1,5 +1,29 @@
+.outer-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+h1{
+    text-align: center;
+    font-size: 46px;
+}
 .main-container{
     display: flex;
     justify-content: center;
     align-items: center;
+    gap: 15px;
+}
+.main-container button{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: x-large;
+    text-align: center;
+    width: 35px;
+    border-radius: 5px;
+    background-color: aquamarine;
+    border: 1px solid black;
+    cursor: pointer;
+}
+.main-container .Resetbtn{
+    width: auto;
 }
